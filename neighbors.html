@@ -2,6 +2,18 @@
 <html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ความชอบเพื่อนบ้าน | ครัว Petit Planet</title><link rel="stylesheet" href="navigation.css">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f8f2;color:#192d25;font:1rem/1.55 system-ui,Tahoma,sans-serif}h1,h2,h3,p,ul{margin:0}a{color:#166749}button,input,select{font:inherit}button,select{cursor:pointer}:focus-visible{outline:3px solid #74a33c;outline-offset:3px}.wrap{width:min(1150px,calc(100% - 34px));margin:auto}.hero{padding:2.55rem 0 3rem;background:radial-gradient(ellipse at 84% 45%,#316b50,#12392d 70%);color:#fff}.hero h1{font-size:clamp(2rem,5vw,3.75rem);line-height:1.2}.hero p{color:#dbeadb;margin-top:.5rem}.find{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:-1.2rem;background:#fff;padding:.85rem;border-radius:14px;border:1px solid #d8e4db}.find input,.find select{padding:.5rem .66rem;border:1px solid #b5cbbb;border-radius:8px;background:#fff;color:#192d25}.find input{flex:1 1 220px;min-width:0}.find button{border:1px solid #166749;border-radius:8px;padding:.5rem .8rem;color:white;background:#166749}.scope,.count{color:#4c6355;margin:.7rem 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:.9rem;padding-bottom:1.6rem}.card{background:#fff;border:1px solid #d8e4db;border-radius:16px;overflow:hidden;min-width:0}.identity{display:flex;align-items:center;gap:.85rem;background:#eaf3e3;padding:.7rem .85rem}.identity img{width:85px;height:85px;object-fit:contain}.identity h2{font-size:1.25rem}.caption,.unknown{color:#4c6355;font-size:.88rem}.card-body{padding:.85rem}.tier+.tier{margin-top:.75rem}.tier h3{font-size:.95rem;margin-bottom:.3rem}.chips{display:flex;gap:.27rem;flex-wrap:wrap;list-style:none;padding:0}.chips li{padding:.11rem .45rem;border-radius:7px;background:#eaf3e3;font-size:.88rem}.loves .chips li{background:#fff2c8;color:#573e13}.dislikes .chips li{background:#f7e9e8;color:#783e3a}.source{font-size:.87rem;padding:0 0 1.7rem}.source p+p{margin-top:.3rem}
+
+.grid{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+.card{display:grid;grid-template-columns:minmax(240px,36%) minmax(0,1fr)}
+.identity{display:grid;place-items:center;min-height:310px;padding:1.25rem;background:radial-gradient(ellipse at 50% 60%,#fbfdf6,#e3efdb 76%)}
+.identity img{width:100%;height:clamp(270px,36vw,360px);object-fit:contain;filter:drop-shadow(0 12px 12px #173d2626)}
+.card-body{padding:clamp(1.2rem,3vw,2.2rem);align-self:center}
+.profile-heading{margin-bottom:1rem}
+.profile-heading h2{font-size:clamp(1.55rem,3vw,2.05rem);line-height:1.2;margin-bottom:.3rem}
+.tier+.tier{margin-top:1rem}
+.tier h3{font-size:1rem}
+.chips li{font-size:.94rem;padding:.2rem .55rem;overflow-wrap:anywhere}
+@media(max-width:680px){.card{grid-template-columns:1fr}.identity{min-height:0;padding:.8rem}.identity img{height:245px}.card-body{padding:1rem}}
 </style></head><body class="site-layout">
 <aside class="site-sidebar" aria-label="เมนูเว็บไซต์"><a class="side-brand" href="index.html">ครัว Petit Planet</a><nav><a href="index.html">ตำราอาหาร</a><a href="ingredients.html">สารบัญวัตถุดิบ</a><a href="neighbors.html" aria-current="page">ความชอบเพื่อนบ้าน</a></nav></aside>
 <div class="site-content"><header class="hero"><div class="wrap"><h1>ความชอบเพื่อนบ้าน</h1><p>ค้นหาของโปรด แท็กที่ชอบ และสิ่งที่ไม่ชอบก่อนเลือกของขวัญ</p></div></header>
@@ -19,11 +31,11 @@ function translated(value){return recipes[value]||thai[value]||value}
 const tiers=[['loves','ของโปรด'],['likes','ชอบ'],['dislikes','ไม่ชอบ']];
 function card([id,name,portrait,...values]){
  const a=tag('article','','card');a.id=id;
- const header=tag('header','','identity');const img=tag('img');img.src='https://petitplanetguide.net'+portrait;img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove(),{once:true});
- const label=tag('div');label.append(tag('h2',name));
+ const header=tag('div','','identity');const img=tag('img');img.src='https://petitplanetguide.net'+portrait;img.alt=name;img.loading='lazy';img.addEventListener('error',()=>img.remove(),{once:true});
+ const label=tag('header','','profile-heading');label.append(tag('h2',name));
  if(id==='yunguo') label.append(tag('p','ของตกแต่งฟาร์มและสีเขียวตรงกับภาพในเกม','caption'));
- header.append(img,label);
- const body=tag('div','','card-body');
+ header.append(img);
+ const body=tag('div','','card-body');body.append(label);
  tiers.forEach(([key,title],i)=>{
   const section=tag('section','','tier '+key);section.append(tag('h3',title));
   if(!values[i].length)section.append(tag('p','ยังไม่มีข้อมูล','unknown'));
