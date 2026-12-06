@@ -1,8 +1,6 @@
 # ครัว Petit Planet
 
-[เปิดเว็บไซต์ครัว Petit Planet](https://petit-planet-th-cookbook.arm-pych.chatgpt.site)
-
-เว็บไซต์ใช้สิทธิ์เข้าถึงของ ChatGPT Sites
+[เปิดเว็บไซต์ครัว Petit Planet บน GitHub Pages](https://munzhkin.github.io/PetitPlanet/)
 
 ตำราอาหารภาษาไทยสำหรับเกม Petit Planet มี 120 เมนู พร้อมภาพอาหาร ตัวกรอง และเกรดขั้นต่ำของวัตถุดิบ
 
