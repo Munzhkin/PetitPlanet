@@ -20,8 +20,13 @@
 .details .grade-key{margin-left:.35rem}
 .grade-legend{display:flex;gap:.35rem .55rem;align-items:baseline;flex-wrap:wrap;color:var(--muted);font-size:.88rem;margin:-.35rem 0 .95rem}
 </style>
+<link rel="stylesheet" href="navigation.css">
 </head>
-<body>
+<body class="site-layout">
+<aside class="site-sidebar" aria-label="เมนูเว็บไซต์">
+<a class="side-brand" href="index.html">ครัว Petit Planet</a>
+<nav><a href="index.html" aria-current="page">ตำราอาหาร</a><a href="ingredients.html">สารบัญวัตถุดิบ</a></nav>
+</aside><div class="site-content">
 <header class="masthead"><div class="wrap"><a class="brand" href="#top"><span aria-hidden="true">♨</span> ครัว Petit Planet</a><a href="#source">แหล่งข้อมูล</a></div></header>
 <main id="top">
 <section class="hero"><div class="wrap"><div class="intro"><p class="eyebrow">Petit Planet</p><h1>ตำราอาหาร<br>ประจำดาว</h1><p>สำรวจ 120 เมนู พร้อมวัตถุดิบ อุปกรณ์ครัว ค่าพลัง และชื่ออังกฤษสำหรับเทียบในเกม</p></div><div class="art" aria-hidden="true"><div class="planet">🍲</div><div class="orb o1">🥕</div><div class="orb o2">🍄</div><span class="star s1">✦</span><span class="star s2">✦</span><span class="star s3">✧</span></div></div></section>
@@ -156,7 +161,12 @@ function groupedIngredients(recipe) {
 function ingredientItem(ingredient, detailed = false) {
   const {value,grade,count} = ingredient;
   const label = detailed && thai(value) !== value ? thai(value) + ' · ' + value : thai(value);
-  const item = node('li','',label + (detailed || count > 1 ? ' ×' + count : ''));
+  const item = node('li');
+  const link = node('a','ingredient-link',label + (detailed || count > 1 ? ' ×' + count : ''));
+  const params = new URLSearchParams({item:value});
+  if (grade) params.set('grade',grade);
+  link.href = 'ingredients.html?' + params;
+  item.append(link);
   if (grade) {
     item.dataset.grade = grade;
     const badge = node('span','grade-key',detailed ? grade + ' · ' + thai(grade) : grade);
@@ -235,7 +245,9 @@ el('finder').addEventListener('submit',event=>{event.preventDefault();render();}
 el('query').addEventListener('input',render);
 el('sort').addEventListener('change',render);
 el('reset-filters').addEventListener('click',()=>{el('finder').reset();for(const axis of axes) selectFilter(axis.key,'');render();el('query').focus();});
+el('query').value = new URLSearchParams(location.search).get('recipe') || '';
 render();
 </script>
+</div>
 </body>
 </html>
