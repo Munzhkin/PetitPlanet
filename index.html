@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ค้นหาสูตรอาหาร วัตถุดิบ อุปกรณ์ครัว และค่าพลังใน Petit Planet">
+<title>ครัว Petit Planet | ตำราอาหารภาษาไทย</title>
+<style>
+:root{color-scheme:light;--forest:#12392d;--dark:#102b22;--green:#166749;--lime:#d8ef9e;--pale:#e9f4e9;--ink:#192d25;--muted:#50655b;--line:#d8e4db;--paper:#f5f8f2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,"Leelawadee UI",Tahoma,sans-serif}h1,h2,h3,p{margin:0}button,input,select{font:inherit}button,select{cursor:pointer}a{color:var(--green)}:focus-visible{outline:3px solid #70a53b;outline-offset:4px}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.masthead{background:var(--dark);color:#fff}.masthead .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:1rem}.brand{display:flex;align-items:center;gap:.65rem;color:inherit;text-decoration:none;font-weight:750}.brand span{background:var(--lime);color:var(--dark);padding:.22rem .55rem;border-radius:10px}.masthead a:last-child{color:#e1efd9;font-size:.9rem}.hero{overflow:hidden;position:relative;color:#fff;background:radial-gradient(ellipse at 76% 40%,#2e7352,transparent 61%),var(--forest)}.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;min-height:360px;position:relative}.intro{padding:50px 0 76px;z-index:1}.intro a{color:var(--lime);text-decoration:none;font-weight:700}.eyebrow{color:var(--lime);font-size:.86rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase}.intro h1{font-size:clamp(2.55rem,6vw,5rem);line-height:1.16;letter-spacing:-.05em;margin:.45rem 0 1rem}.intro p:last-child{color:#e2eedc;max-width:34rem;font-size:1.08rem}.art{min-height:310px;position:relative;display:grid;place-items:center;isolation:isolate}.planet{position:relative;width:216px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 29%,#f3ffcd,#b9dc7d 53%,#70a159 78%);box-shadow:0 0 55px #d7f2a14a,inset -17px -15px 25px #093c3150;font-size:6.7rem;transform:rotate(-12deg)}.planet:before,.planet:after{content:"";position:absolute;width:148%;height:45%;border:2px solid #efffd9ad;border-radius:50%;transform:rotate(-12deg)}.planet:before{z-index:-1}.planet:after{border-top-color:transparent;border-left-color:transparent}.orb{position:absolute;padding:.5rem;display:grid;place-items:center;width:64px;height:64px;background:#d7eba730;border:1px solid #d9f1b259;border-radius:50%;font-size:1.9rem}.o1{left:9%;top:17%;transform:rotate(-13deg)}.o2{right:9%;bottom:10%;transform:rotate(12deg)}.star{position:absolute;color:#e0f3a9;line-height:1}.s1{right:13%;top:14%;font-size:2rem}.s2{left:15%;bottom:16%;font-size:1.5rem}.s3{right:4%;top:49%}.finder{position:relative;z-index:2;margin-top:-34px;padding:1.35rem;background:white;border-radius:20px;border:1px solid var(--line);box-shadow:0 12px 32px #163b2310}.search{display:flex;gap:.65rem}.search input{min-width:0;flex:1;padding:.72rem .9rem;border:1px solid #b5cbbb;border-radius:10px;background:#f8fbf7;color:var(--ink)}.primary{border:1px solid var(--green);border-radius:10px;padding:.65rem 1.35rem;background:var(--green);color:white;font-weight:700}.primary:hover{background:var(--forest)}.filters{display:flex;align-items:end;flex-wrap:wrap;gap:.75rem;margin-top:1rem}.filters label{display:grid;gap:.22rem;font-size:.875rem;color:var(--muted);font-weight:650}.filters select{appearance:none;border:1px solid var(--line);border-radius:8px;padding:.45rem 2rem .45rem .65rem;background:linear-gradient(45deg,transparent 50%,#315748 50%) right 12px center/5px 5px no-repeat,linear-gradient(135deg,#315748 50%,transparent 50%) right 7px center/5px 5px no-repeat,#fff;color:var(--ink);max-width:100%}.reset{border:0;background:transparent;color:var(--green);padding:.48rem .5rem;text-decoration:underline;text-underline-offset:3px}.catalog{padding:2.1rem 0 3rem}.heading{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.35rem}.heading h2{font-size:clamp(1.6rem,4vw,2.1rem);letter-spacing:-.025em}.count{font-weight:700;color:var(--green);white-space:nowrap}.note{color:var(--muted);margin-bottom:1.1rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 10px #12392d08}.card-top{padding:1rem 1rem .72rem;display:flex;gap:.75rem;align-items:flex-start}.icon{width:52px;height:52px;display:grid;place-items:center;background:#e6f1d9;border-radius:13px;font-size:1.72rem;flex:none}.card h3{font-size:1.13rem;line-height:1.4}.en{color:var(--muted);font-size:.875rem;line-height:1.4;margin-top:.2rem}.card-body{padding:0 1rem .9rem;flex:1}.meta{display:flex;gap:.45rem;flex-wrap:wrap;margin:.1rem 0 .75rem}.tag{background:var(--pale);color:#21533d;border-radius:99px;padding:.16rem .6rem;font-size:.8rem;font-weight:650}.tag.alt{background:#f0f3eb;color:#3e5749}.ing-label{font-size:.83rem;color:var(--muted);font-weight:700}.ingredients{margin:.2rem 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem}.ingredients li{border:1px solid var(--line);border-radius:7px;padding:.1rem .42rem;font-size:.87rem}.card-bottom{background:#f1f6ed;border-top:1px solid var(--line);padding:.52rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.85rem}.card-bottom strong{color:var(--green);white-space:nowrap}.card-bottom button{background:none;border:0;color:var(--green);padding:.25rem 0;text-decoration:underline;text-underline-offset:3px}.empty{border:1px dashed #b0c5b7;border-radius:14px;text-align:center;padding:2rem;background:white}.footer{background:var(--dark);color:#dcead9;padding:1.5rem 0}.footer a{color:var(--lime)}.footer p{font-size:.9rem}dialog{width:min(565px,calc(100% - 32px));max-height:85dvh;overflow:auto;border:1px solid var(--line);border-radius:20px;padding:1.4rem;color:var(--ink)}dialog::backdrop{background:#0b251ab5}.dialog-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}.close{border:0;background:var(--pale);color:var(--green);border-radius:8px;padding:.35rem .7rem}.details{display:grid;grid-template-columns:1fr 1.7fr;gap:.45rem .85rem}.details dt{font-weight:700}.details dd{margin:0}.details ul{margin:0;padding-left:1.15rem}.sub{font-size:.85rem;color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .wrap{grid-template-columns:1.25fr 1fr}.planet{width:165px;font-size:5.2rem}.o1{left:1%}.o2{right:2%}}
+@media(max-width:590px){.wrap{width:calc(100% - 28px)}.masthead .wrap{min-height:56px}.hero .wrap{grid-template-columns:1fr;min-height:0}.intro{padding:30px 0 0}.intro h1{margin:.3rem 0 .55rem}.art{min-height:195px;margin-bottom:34px}.planet{width:120px;font-size:3.7rem}.orb{width:46px;height:46px;font-size:1.4rem}.o1{left:13%;top:14%}.o2{right:13%;bottom:13%}.finder{padding:.82rem}.primary{padding:.6rem .8rem}.filters{gap:.55rem}.filters label{max-width:100%;flex:auto}.filters select{width:100%}.grid{grid-template-columns:1fr}.catalog{padding-top:1.4rem}.heading{gap:.3rem}.card h3{font-size:1.12rem}}
+.filter-groups{display:grid;gap:.55rem;margin-top:1rem}.filter-row{display:grid;grid-template-columns:8.2rem minmax(0,1fr);gap:.45rem .8rem;align-items:baseline}.filter-row strong{color:var(--forest);font-size:.92rem}.chips{display:flex;flex-wrap:wrap;gap:.36rem}.chip{border:1px solid #cbdccc;border-radius:9px;background:#f2f8ed;color:var(--ink);padding:.26rem .7rem;min-height:34px;font-size:.875rem}.chip:hover:not(:disabled){border-color:var(--green)}.chip[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green);font-weight:750}.chip:disabled{opacity:.47;cursor:default}.filter-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem;margin-top:.8rem}.filter-actions label{font-size:.88rem;color:var(--muted)}.filter-actions select{margin-left:.4rem;border:1px solid var(--line);border-radius:8px;padding:.38rem;background:white;color:var(--ink)}.filter-hint{margin:.75rem 0 0;color:var(--muted);font-size:.84rem}.icon.dish-icon{width:78px;height:78px;padding:6px;background:radial-gradient(circle at 35% 35%,#f1f8df,#dfedd7)}.dish-icon img{width:100%;height:100%;object-fit:contain}.dish-icon.missing{font-size:1.35rem;color:var(--muted)}.dialog-identity{display:flex;gap:.85rem;align-items:center}.footer p+p{margin-top:.4rem}
+@media(max-width:590px){.filter-row{grid-template-columns:1fr;gap:.22rem}.filter-groups{gap:.58rem}.chip{min-height:38px}.icon.dish-icon{width:68px;height:68px}}
+
+.ingredients li[data-grade=Rare],.grade-key[data-grade=Rare]{background:#f0e5fb;border-color:#d8bfed;color:#562c79}
+.ingredients li[data-grade=Stellar],.grade-key[data-grade=Stellar]{background:#fff0bd;border-color:#e8cd77;color:#624409}
+.grade-key{border:1px solid var(--line);border-radius:6px;padding:.06rem .38rem;font-size:.83rem;font-weight:700;white-space:nowrap}
+.ingredients li .grade-key{border:0;padding:0 0 0 .24rem;color:inherit}
+.details .grade-key{margin-left:.35rem}
+.grade-legend{display:flex;gap:.35rem .55rem;align-items:baseline;flex-wrap:wrap;color:var(--muted);font-size:.88rem;margin:-.35rem 0 .95rem}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="wrap"><a class="brand" href="#top"><span aria-hidden="true">♨</span> ครัว Petit Planet</a><a href="#source">แหล่งข้อมูล</a></div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div class="intro"><p class="eyebrow">Petit Planet</p><h1>ตำราอาหาร<br>ประจำดาว</h1><p>สำรวจ 120 เมนู พร้อมวัตถุดิบ อุปกรณ์ครัว ค่าพลัง และชื่ออังกฤษสำหรับเทียบในเกม</p></div><div class="art" aria-hidden="true"><div class="planet">🍲</div><div class="orb o1">🥕</div><div class="orb o2">🍄</div><span class="star s1">✦</span><span class="star s2">✦</span><span class="star s3">✧</span></div></div></section>
+<div class="wrap">
+<form id="finder" class="finder" role="search" aria-label="ค้นหาสูตรอาหาร">
+<div class="search"><input id="query" type="search" aria-label="คำค้นชื่ออาหารหรือวัตถุดิบ" placeholder="ค้นหา เช่น ซุปเห็ด, ข้าว, Cooking Pot"><button class="primary" type="submit">ค้นหา</button></div>
+<div id="filter-groups" class="filter-groups"></div>
+<p class="filter-hint">เลเวลและคุณภาพกรองได้ตามข้อมูลที่แหล่งอ้างอิงระบุ ปุ่มสีจางคือระดับที่ยังไม่มีข้อมูล</p>
+<div class="filter-actions"><button id="reset-filters" class="reset" type="button">ล้างตัวกรองทั้งหมด</button><label>เรียงตาม<select id="sort"><option value="wiki">ลำดับในวิกิ</option><option value="strength">ค่าพลังสูงสุด</option><option value="thai">ชื่อภาษาไทย</option></select></label></div>
+</form>
+<section class="catalog" aria-labelledby="catalog-title"><div class="heading"><h2 id="catalog-title">สารบัญเมนู</h2><p class="count" id="count" role="status"></p></div><p class="note">ชื่อไทยเป็นคำแปลประกอบ ชื่ออังกฤษอ้างอิงจากวิกิ</p><p class="grade-legend">เกรดขั้นต่ำของวัตถุดิบ <span class="grade-key" data-grade="Rare">Rare · หายาก</span> <span class="grade-key" data-grade="Stellar">Stellar · ระดับดาว</span> <span>พื้นขาว = แหล่งข้อมูลไม่ระบุเกรดขั้นต่ำ</span></p><div id="grid" class="grid"></div><p id="empty" class="empty" hidden>ไม่พบเมนูที่ตรงกับคำค้นหรือตัวกรอง</p><noscript>เปิด JavaScript เพื่อดูรายการอาหารและใช้ระบบค้นหา</noscript></section>
+</div>
+</main>
+<footer class="footer" id="source"><div class="wrap"><p>คู่มือแฟนเกมภาษาไทย อ้างอิงตารางอาหารจาก <a href="https://petitplanet.wiki/Dish">The Petit Planet Wiki</a></p><p>ภาพอาหาร © HoYoverse จาก <a href="https://petitplanetwiki.net/recipes/">Petit Planet Guide</a>, <a href="https://petitplanetwiki.cc/th/wiki/dishes/">Petit Planet Wiki (ภาษาไทย)</a> และ <a href="https://gamenavi.net/petit-planet/items/dishes/fruity-seafood-laksa/">GameNavi</a> ระดับคุณภาพอาหารอ้างอิงจาก Petit Planet Wiki (ภาษาไทย) และเกรดวัตถุดิบจาก <a href="https://petitplanetwiki.net/recipes/">ตารางสูตร Petit Planet Guide</a></p></div></footer>
+<dialog id="dialog" aria-labelledby="dish-title"><div class="dialog-head"><div class="dialog-identity"><div id="dish-art"></div><div><h2 id="dish-title"></h2><p class="en" id="dish-en"></p></div></div><form method="dialog"><button class="close" aria-label="ปิดรายละเอียด">ปิด</button></form></div><dl class="details" id="details"></dl></dialog>
+<script type="application/json" id="recipes">
+[["Aromatic Fruit Tea","ชาผลไม้หอม","78",["Fruit","Fruit"],"1","Cooking Pot","Simple",["Drink"],30,"",[]],["BBQ Meatshrooms","เห็ดย่างบาร์บีคิวรสเนื้อ","89",["Mushroom","Seafood"],"","Cooking Pot","Secret",["Mixed","Fried Food"],90,"Mighty Strike II",[]],["Baked Rice Pudding","พุดดิ้งข้าวอบ","57",["Rice","Milk"],"","Oven","Simple",["Dessert"],35,"Mighty Strike I",[]],["Bamboo Apple Slushie","แอปเปิลหน่อไม้ปั่นเกล็ดน้ำแข็ง","47",["Bamboo Shoot","Fruit"],"","Cooking Pot","Secret",["Dessert"],60,"Mighty Strike I",[]],["Bamboo Infused Fish Soup","ซุปปลาใส่หน่อไม้","41",["Bamboo Shoot","Vegetable","Fish"],"","Cooking Pot","Signature",["Mixed","Soup"],80,"Angler's Strength I",[]],["Berry Rice Delight","เครื่องดื่มข้าวกับเบอร์รี","73",["Fruit","Grain"],"","Blender","Simple",["Drink"],35,"",[]],["Blissful Floral & Fruit Tea","ชาดอกไม้และผลไม้หอมละมุน","76",["Fruit / Flower","Flower"],"1","Cooking Pot","Simple",["Drink"],30,"",[]],["Blueberry Peach Bun","ซาลาเปาทรงลูกท้อไส้บลูเบอร์รี","52",["Plump Wheat / Strange Wheat","Blue Fruit"],"","Cooking Pot","Secret",["Dessert"],80,"Power Spread I",["Recipe: Manna"]],["Braised Hodgepodge","ผัดผักเห็ดรวม","5",["Mushroom","Plump Corn / Strange Corn","Vegetable"],"","Cooking Pot","Signature",["Vegetarian Dish","Stir-Fry"],70,"Quick Tilling I",[]],["Campfire-Grilled Fish","ปลาย่างรอบกองไฟ","33",["Fish","Fish"],"","Oven","Secret",["Meat Dish","Grilled Dish"],90,"Angler's Strength II",[]],["Carapulcra Stew","สตูคาราปุลกรา","20",["Meat (Type)","Grain"],"","Cooking Pot","Secret",["Meat Dish","Stew"],90,"Quick Tilling II",[]],["Carrot & Meat Stew","สตูแครอตกับเนื้อ","21",["Plump Carrot / Strange Carrot","Meat"],"","Cooking Pot","Simple",["Mixed","Stew"],50,"Mighty Strike I",[]],["Catch of the Day Soup","ซุปปลาที่จับได้วันนี้","39",["Fish","Fish"],"1","Cooking Pot","Simple",["Meat Dish","Soup"],40,"",[]],["Caterpillar Fungus Herbal Remedy","ยาสมุนไพรเห็ดถั่งเช่า","15",["Mushroom","Bamboo Shoot","Vegetable"],"","Cooking Pot","Secret",["Vegetarian Dish","Stew"],80,"Power Spread I",[]],["Chilled Fruit Noodles","บะหมี่เย็นผลไม้","109",["Fruit","Plump Wheat / Strange Wheat"],"","Cooking Pot","Signature",["Vegetarian Dish","Main Dish"],60,"Power Spread I",[]],["Citrus Peach Bun","ซาลาเปาทรงลูกท้อรสซิตรัส","50",["Plump Wheat / Strange Wheat","Yellow Fruit"],"","Cooking Pot","Secret",["Dessert"],80,"Power Spread I",["Recipe: Manna"]],["Cloud-Froth Wheat Milk","นมข้าวสาลีฟองนุ่ม","75",["Grain","Milk"],"","Blender","Simple",["Drink"],50,"Quick Tilling I",[]],["Cloudlet Cookies","คุกกี้ก้อนเมฆ","58",["Plump Wheat / Strange Wheat","Milk"],"","Oven","Secret",["Dessert"],70,"",[]],["Country-Style Congee","โจ๊กผักแบบบ้าน ๆ","92",["Vegetable","Grain"],"","Cooking Pot","Simple",["Vegetarian Dish","Main Dish"],40,"",[]],["Crab & Clam Stir-Fry","ปูผัดหอย","2",["Crab / Hermit Crab (Type)","Shellfish"],"2","Cooking Pot","Simple",["Meat Dish","Stir-Fry"],45,"",[]],["Cream Cheese Garlic Bun","ขนมปังกระเทียมครีมชีส","63",["Plump Garlic / Strange Garlic","Grain","Milk"],"","Oven","Signature",["Dessert"],50,"Quick Tilling II",[]],["Crimson Tassel Peach Bun","ซาลาเปาทรงลูกท้อพู่แดง","60",["Plump Wheat / Strange Wheat","Red Fruit"],"","Oven","Secret",["Dessert"],80,"Power Spread I",[]],["Crystal-Glazed Fish with Rice","ข้าวหน้าปลาเคลือบใส","97",["Freshwater Fish","Rice","Vegetable"],"","Cooking Pot","Signature",["Mixed","Main Dish"],90,"Angler's Strength II",[]],["Dazzling Juice","น้ำผลไม้ประกายสดใส","71",["Fruit","Fruit"],"","Blender","Simple",["Drink"],30,"",[]],["Di San Xian","ตี้ซานเซียน","8",["Potato","Plump Eggplant / Strange Eggplant","Pepper"],"","Cooking Pot","Secret",["Vegetarian Dish","Stir-Fry"],80,"Power Spread I",[]],["Dreamy Blend","เครื่องดื่มปั่นแห่งฝัน","86",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Blender","Simple",["Drink"],100,"Power Spread II",[]],["Dreamy Claypot Medley","สตูหม้อดินรวมแห่งฝัน","19",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Cooking Pot","Simple",["Mixed","Stew"],110,"Lightfoot II",[]],["Dreamy Coast Seafood Feast","ผัดซีฟู้ดชายฝั่งแห่งฝัน","3",["Shrimp","Fish","Vegetable","Mushroom"],"","Cooking Pot","Banquet",["Mixed","Stir-Fry"],170,"Lightfoot III",[]],["Dreamy Fish Trio","สามปลารสเลิศแห่งฝัน","88",["Saltwater Fish","Mushroom","Tomato"],"","Cooking Pot","Signature",["Mixed","Fried Food"],130,"Angler's Strength III",[]],["Dreamy Fresh-Catch Sushi","ซูชิปลาสดแห่งฝัน","99",["Fish","Rice","Rice","Vegetable"],"","Cooking Pot","Banquet",["Mixed","Main Dish"],180,"Angler's Strength III",[]],["Dreamy Garden's Bounty Feast","ผัดพืชสวนแห่งฝัน","7",["Bamboo Shoot","Vegetable","Flower"],"","Cooking Pot","Signature",["Vegetarian Dish","Stir-Fry"],120,"Quick Tilling II",[]],["Dreamy Golden Fried Rice","ข้าวผัดทองคำแห่งฝัน","100",["Meat","Egg","Vegetable","Dreamcrown Rice"],"","Cooking Pot","Banquet",["Mixed","Main Dish"],150,"Quick Tilling III",[]],["Dreamy Miracle Garlic Lobster","ล็อบสเตอร์กระเทียมมหัศจรรย์แห่งฝัน","29",["Lobster","Vegetable","Garlic","Shellfish"],"","Oven","Signature",["Mixed","Grilled Dish"],140,"Lightfoot III",[]],["Dreamy Mixed Grill","ของย่างรวมแห่งฝัน","36",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Oven","Simple",["Mixed","Grilled Dish"],110,"Quick Tilling II",[]],["Dreamy Ruby & Emerald Fish Feast","สตูปลาทับทิมและมรกตแห่งฝัน","13",["Freshwater Fish","Green Vegetable","Red Vegetable"],"","Cooking Pot","Signature",["Mixed","Stew"],140,"Angler's Strength III",[]],["Dreamy Seabreeze Lobster Stew","สตูล็อบสเตอร์สายลมทะเลแห่งฝัน","11",["Lobster","Freshwater Fish","Shellfish","Mushroom"],"","Cooking Pot","Banquet",["Meat Dish","Stew"],120,"Angler's Strength II",[]],["Dreamy Shellfish & Seafood Platter","จานซีฟู้ดและหอยแห่งฝัน","14",["Lobster","Mushroom","Crab","Shellfish"],"","Cooking Pot","Banquet",["Meat Dish","Stew"],170,"Lightfoot III",[]],["Dreamy Stargazy Blueberry Pie","พายบลูเบอร์รีปลาชมดาวแห่งฝัน","62",["Fish","Wheat","Shellfish","Dreamcrown Blueberry"],"","Oven","Banquet",["Dessert"],170,"Mighty Strike III",[]],["Dreamy Strawberry Shortcake","สตรอว์เบอร์รีชอร์ตเค้กแห่งฝัน","61",["Milk","Milk","Wheat","Dreamcrown Strawberry"],"","Oven","Banquet",["Dessert"],130,"Mighty Strike III",[]],["Dreamy Tomato Noodle Soup","บะหมี่น้ำมะเขือเทศแห่งฝัน","113",["Garlic","Wheat","Milk","Dreamcrown Tomato"],"","Cooking Pot","Banquet",["Vegetarian Dish","Main Dish"],150,"Quick Tilling III",[]],["Field & Orchard Salad","สลัดจากไร่และสวนผลไม้","91",["Yellow Fruit","Green Fruit","Red Fruit"],"","Cooking Pot","Signature",["Vegetarian Dish","Main Dish"],60,"",[]],["Fish Baked Clay Pot Rice","ข้าวอบปลาในหม้อดิน","102",["Fish","Grain"],"","Oven","Simple",["Mixed","Main Dish"],45,"",[]],["Floral Melon Pie","พายเมลอนกลิ่นดอกไม้","46",["Plump Melon / Strange Melon","Wheat","Flower"],"","Cooking Pot","Signature",["Dessert"],70,"Power Spread I",[]],["Floral Melon Tea","ชาเมลอนกลิ่นดอกไม้","68",["Melon","Flower","Melon"],"","Cooking Pot","Signature",["Drink"],40,"",[]],["Forager's Salad","สลัดของป่า","130",["Fruit / Flower","Mushroom"],"1","Cooking Pot","Simple",["Vegetarian Dish","Main Dish"],35,"",[]],["Four Seasons Soup","ซุปสี่ฤดู","45",["Fruit","Vegetable"],"","Cooking Pot","Simple",["Vegetarian Dish","Soup"],50,"Quick Tilling I",[]],["Fried Fish & Tomato Pizza","พิซซ่าปลาทอดและมะเขือเทศ","101",["Tomato","Fish","Wheat"],"","Oven","Signature",["Mixed","Main Dish"],60,"Angler's Strength I",[]],["Fruit & Veggie Juice","น้ำผักผลไม้","74",["Fruit","Vegetable"],"","Blender","Simple",["Drink"],35,"",[]],["Fruit Fiesta Donut","โดนัตผลไม้รวม","59",["Wheat","Fruit"],"","Oven","Secret",["Dessert"],80,"",[]],["Fruit-Crusted Baked Fish","ปลาอบเคลือบผลไม้","23",["Fruit","Saltwater Fish"],"","Oven","Simple",["Mixed","Grilled Dish"],45,"",[]],["Fruit-Infused Fish Stew","สตูปลาใส่ผลไม้","12",["Fruit","Fish"],"","Cooking Pot","Simple",["Mixed","Stew"],70,"Angler's Strength I",[]],["Fruity Rice Cake Trio","ขนมข้าวสามสีหน้าผลไม้","54",["Plump Rice / Strange Rice","Green Fruit","Red Fruit","Yellow Fruit"],"","Oven","Banquet",["Dessert"],100,"Power Spread II",[]],["Fruity Seafood Laksa","ลักซาซีฟู้ดผลไม้","9",["Fruit","Seafood"],"2","Cooking Pot","Simple",["Mixed","Stir-Fry"],45,"",[]],["Fruity Wheat Milk","นมข้าวสาลีผสมผลไม้","72",["Fruit","Wheat","Milk"],"","Blender","Signature",["Drink"],60,"",[]],["Full Sail Shrimp & Fish Soup","ซุปกุ้งและปลาทะเล","39",["Saltwater Fish","Shrimp"],"2","Cooking Pot","Simple",["Meat Dish","Soup"],40,"",[]],["Grain Porridge","โจ๊กธัญพืช","109",["Grain","Grain"],"2","Cooking Pot","Simple",["Vegetarian Dish","Main Dish"],40,"Mighty Strike I",[]],["Granny's Veggie Fried Rice","ข้าวผัดผักสูตรคุณยาย","98",["Carrot","Tomato","Cabbage","Grain"],"","Cooking Pot","Banquet",["Vegetarian Dish","Main Dish"],160,"Quick Tilling III",[]],["Grilled Fish & Veggies","ปลาย่างกับผัก","26",["Freshwater Fish","Vegetable"],"","Oven","Simple",["Mixed","Grilled Dish"],45,"",[]],["Grilled Shrimp & Lobster Fruit Platter","จานกุ้งและล็อบสเตอร์ย่างกับผลไม้","27",["Shrimp","Shrimp","Fruit"],"","Oven","Signature",["Mixed","Grilled Dish"],120,"Lightfoot II",[]],["Hearty Fish & Veggie Ramen","ราเมนปลาและผัก","107",["Fish","Vegetable","Plump Wheat / Strange Wheat"],"","Cooking Pot","Signature",["Mixed","Main Dish"],90,"Quick Tilling II",[]],["Hexian Fruity Rice Drink","เครื่องดื่มข้าวผสมผลไม้แบบเฮ่อเซียน","78",["Rice","Apple","Plum"],"","Blender","Signature",["Drink"],50,"",[]],["Hexian Rice & Wheat Milk","นมข้าวและข้าวสาลีแบบเฮ่อเซียน","76",["Wheat","Rice","Milk"],"","Blender","Signature",["Drink"],45,"",[]],["Homestyle Blend","เครื่องดื่มปั่นแบบบ้าน ๆ","84",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Blender","Simple",["Drink"],40,"",[]],["Homestyle Claypot Medley","สตูหม้อดินรวมแบบบ้าน ๆ","18",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Cooking Pot","Simple",["Mixed","Stew"],45,"",[]],["Homestyle Mixed Grill","ของย่างรวมแบบบ้าน ๆ","34",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Oven","Simple",["Mixed","Grilled Dish"],45,"",[]],["Jumbo Fish Temaki","เทมากิปลาชิ้นใหญ่","93",["Saltwater Fish","Vegetable","Plump Rice / Strange Rice"],"","Cooking Pot","Signature",["Mixed","Main Dish"],90,"Quick Tilling II",[]],["Kabuto Rice Bun","ซาลาเปาข้าวคาบูโตะ","48",["Plump Rice / Strange Rice","Fruit"],"","Cooking Pot","Secret",["Dessert"],80,"Mighty Strike I",[]],["Miracle Feast Barrel Punch","พันช์ถังใหญ่แห่งงานเลี้ยงมหัศจรรย์","121",[],"","","Miracle Feast",["Miracle Feast","Drink"],180,"",["Chance to obtain when cooking any Drink *"]],["Miracle Feast Blazing Stir-Fry","ผัดไฟแรงแห่งงานเลี้ยงมหัศจรรย์","117",[],"","","Miracle Feast",["Miracle Feast","Stir-Fry"],180,"",["Chance to obtain when cooking any Stir-Fry *"]],["Miracle Feast Bountiful Rice","ข้าวจานใหญ่แห่งงานเลี้ยงมหัศจรรย์","116",[],"","","Miracle Feast",["Miracle Feast","Main Dish"],180,"",["Chance to obtain when cooking any Main Dish *"]],["Miracle Feast Claypot Soup","ซุปหม้อดินแห่งงานเลี้ยงมหัศจรรย์","119",[],"","","Miracle Feast",["Miracle Feast","Soup"],180,"",["Chance to obtain when cooking any Soup *"]],["Miracle Feast Dessert Tower","หอขนมหวานแห่งงานเลี้ยงมหัศจรรย์","118",[],"","","Miracle Feast",["Miracle Feast","Dessert"],180,"",["Chance to obtain when cooking any Dessert *"]],["Miracle Feast Golden Fry Bowl","ของทอดสีทองแห่งงานเลี้ยงมหัศจรรย์","120",[],"","","Miracle Feast",["Miracle Feast","Fried Food"],180,"",["Chance to obtain when cooking any Fried Food *"]],["Miracle Feast Mega Skewer","ของย่างเสียบไม้ยักษ์แห่งงานเลี้ยงมหัศจรรย์","115",[],"","","Miracle Feast",["Miracle Feast","Grilled Dish"],180,"",["Chance to obtain when cooking any Grilled Dish *"]],["Miracle Feast Stew","สตูแห่งงานเลี้ยงมหัศจรรย์","114",[],"","","Miracle Feast",["Miracle Feast","Stew"],180,"",["Chance to obtain when cooking any Stew *"]],["Mushroom & Fish Broth","น้ำซุปเห็ดกับปลา","40",["Mushroom","Fish"],"2","Cooking Pot","Simple",["Mixed","Soup"],40,"",[]],["Mushroom Soup","ซุปเห็ด","45",["Mushroom","Mushroom"],"1","Cooking Pot","Simple",["Vegetarian Dish","Soup"],30,"",[]],["Mushroom, Fruit & Veggie Skewers","เห็ด ผลไม้ และผักเสียบไม้","31",["Mushroom","Vegetable"],"","Oven","Simple",["Vegetarian Dish","Grilled Dish"],40,"",[]],["Mysterious Baked Treat","ขนมอบปริศนา","",[],"","","Mysterious Dish",["Mysterious Dish"],10,"Food Poisoning",["Chance to obtain when cooking any dish using Oven *"]],["Mysterious Dish","อาหารปริศนา","",[],"","","Mysterious Dish",["Mysterious Dish"],10,"Food Poisoning",["Chance to obtain when cooking any dish using Cooking Pot *"]],["Mysterious Juice","น้ำผลไม้ปริศนา","",[],"","","Mysterious Dish",["Mysterious Dish"],10,"Food Poisoning",["Chance to obtain when cooking any dish using Blender *"]],["Pandan Peach Bun","ซาลาเปาทรงลูกท้อกลิ่นใบเตย","51",["Plump Wheat / Strange Wheat","Green Fruit"],"","Cooking Pot","Secret",["Dessert"],80,"Quick Tilling I",["Recipe: Manna"]],["Pineapple Grilled Fish Skewers","ปลาย่างเสียบไม้กับสับปะรด","25",["Fish","Pineapple"],"","Oven","Simple",["Mixed","Grilled Dish"],45,"",[]],["Prime Veggie Wheat Blend","เครื่องดื่มผักและข้าวสาลีปั่น","77",["Wheat","Vegetable","Wheat"],"","Blender","Signature",["Drink"],70,"Power Spread I",[]],["Rainbow Fruit Rice Bowl","ข้าวหน้าผลไม้สีรุ้ง","96",["Yellow Fruit","Green Fruit","Red Fruit","Grain"],"","Cooking Pot","Banquet",["Vegetarian Dish","Main Dish"],110,"",[]],["Rare Blend","เครื่องดื่มปั่นระดับหายาก","85",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Blender","Simple",["Drink"],60,"Mighty Strike I",[]],["Rare Claypot Medley","สตูหม้อดินรวมระดับหายาก","17",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Cooking Pot","Simple",["Mixed","Stew"],70,"Angler's Strength I",[]],["Rare Crab & Spring Bamboo Broth","น้ำซุปปูกับหน่อไม้อ่อนระดับหายาก","42",["Crab","Bamboo Shoot","Bamboo Shoot"],"","Cooking Pot","Signature",["Mixed","Soup"],80,"Mighty Strike I",[]],["Rare Mixed Grill","ของย่างรวมระดับหายาก","35",["Produce / Meat (Type)","Produce / Meat (Type)"],"","Oven","Simple",["Mixed","Grilled Dish"],70,"Angler's Strength I",[]],["Rice Cake Noodles with Veggies & Mushrooms","เส้นแป้งข้าวกับผักและเห็ด","111",["Wheat","Rice","Mushroom","Vegetable"],"","Cooking Pot","Banquet",["Vegetarian Dish","Main Dish"],80,"Mighty Strike I",[]],["Rustic Veggie Pizza","พิซซ่าผักสไตล์บ้าน ๆ","105",["Mushroom","Wheat","Cucumber"],"","Oven","Signature",["Vegetarian Dish","Main Dish"],60,"Quick Tilling I",[]],["Sea Breeze Pizza","พิซซ่าสายลมทะเล","103",["Seafood","Vegetable","Plump Wheat / Strange Wheat"],"","Oven","Signature",["Mixed","Main Dish"],110,"Quick Tilling II",[]],["Sea Urchin Lobster Bisque","ซุปข้นเม่นทะเลและล็อบสเตอร์","44",["Sea Urchin (Type)","Lobster"],"2","Cooking Pot","Simple",["Meat Dish","Soup"],40,"",[]],["Seafood Clay Pot Rice","ข้าวอบซีฟู้ดในหม้อดิน","104",["Seafood","Grain"],"","Oven","Simple",["Mixed","Main Dish"],70,"Lightfoot I",[]],["Seafood Combo Noodle Soup","บะหมี่น้ำซีฟู้ดรวม","108",["Seafood","Wheat"],"","Cooking Pot","Simple",["Mixed","Main Dish"],70,"Lightfoot I",[]],["Seafood Congee","โจ๊กซีฟู้ด","95",["Seafood","Grain"],"2","Cooking Pot","Simple",["Mixed","Main Dish"],45,"",[]],["Seared Seafood Platter","จานซีฟู้ดจี่กระทะ","24",["Saltwater Fish","Shrimp / Lobster","Shellfish"],"","Oven","Signature",["Meat Dish","Grilled Dish"],80,"Angler's Strength I",[]],["Seaside Skewers","ซีฟู้ดชายทะเลเสียบไม้","28",["Seafood","Fruit","Meat"],"","Oven","Signature",["Mixed","Grilled Dish"],70,"Lightfoot I",[]],["Seasonal Veggie BBQ Party","ปาร์ตี้บาร์บีคิวผักตามฤดูกาล","32",["Plump Potato / Strange Potato","Plump Tomato / Strange Tomato","Plump Carrot / Strange Carrot","Plump Cucumber / Strange Cucumber"],"","Oven","Banquet",["Vegetarian Dish","Grilled Dish"],100,"Quick Tilling II",[]],["Shellfish Congee","โจ๊กหอย","94",["Shellfish","Grain"],"","Cooking Pot","Simple",["Mixed","Main Dish"],45,"",[]],["Shrimp & Fish Tempura","เทมปุระกุ้งและปลา","87",["Fish","Grain","Shrimp / Lobster"],"","Cooking Pot","Signature",["Meat Dish","Fried Food"],80,"Angler's Strength I",[]],["Sizzling Mixed Fruit Skewers","ผลไม้รวมย่างเสียบไม้","30",["Fruit","Fruit"],"","Oven","Simple",["Vegetarian Dish","Grilled Dish"],30,"",[]],["Spicy Lobster Soup","ซุปล็อบสเตอร์รสเผ็ด","22",["Fruit","Pepper","Lobster"],"","Cooking Pot","Signature",["Mixed","Stew"],90,"Lightfoot II",[]],["Spicy Smash-atouille Rice","ข้าวสแมชอะทูอีรสเผ็ด","9",["Plump Eggplant / Strange Eggplant","Pepper","Rice"],"","Cooking Pot","Signature",["Vegetarian Dish","Stir-Fry"],70,"Power Spread I",[]],["Spring Noodle Soup","บะหมี่น้ำฤดูใบไม้ผลิ","110",["Wheat","Wheat"],"","Cooking Pot","Simple",["Vegetarian Dish","Main Dish"],40,"",[]],["Steamed Rice Cake","ขนมข้าวนึ่ง","56",["Grain","Rice","Milk"],"","Oven","Signature",["Dessert"],50,"",[]],["Steamed Seafood","ซีฟู้ดนึ่ง","10",["Seafood","Seafood"],"2","Cooking Pot","Simple",["Meat Dish","Stew"],45,"",[]],["Strawberry Shortcake","สตรอว์เบอร์รีชอร์ตเค้ก","53",["Milk","Wheat","Strawberry"],"","Oven","Signature",["Dessert"],50,"",[]],["Taffean Fruit Blend","ผลไม้ปั่นแบบทัฟเฟียน","83",["Cactus Fruit","Avocado","Mango"],"","Blender","Signature",["Drink"],40,"",[]],["Tomato & Shoot Borscht","ซุปบอร์ชต์มะเขือเทศและหน่อไม้","16",["Plump Tomato / Strange Tomato","Bamboo Shoot","Potato"],"","Cooking Pot","Signature",["Vegetarian Dish","Stew"],70,"Quick Tilling I",[]],["Tomato Braised Fish","ปลาตุ๋นมะเขือเทศ","6",["Tomato","Freshwater Fish"],"2","Cooking Pot","Simple",["Mixed","Stir-Fry"],45,"",[]],["Tomato Lobster Bisque","ซุปข้นล็อบสเตอร์และมะเขือเทศ","38",["Tomato","Lobster"],"","Cooking Pot","Simple",["Mixed","Soup"],40,"Power Spread I",[]],["Tricolor Veggie Rice Bake","ข้าวอบผักสามสี","106",["Grain","Green Vegetable","Red Vegetable","Yellow Vegetable"],"","Oven","Banquet",["Vegetarian Dish","Main Dish"],110,"Power Spread II",[]],["Urchin Shell Steamed Egg","ไข่ตุ๋นในเปลือกเม่นทะเล","4",["Sea Urchin (Type)","Crab","Egg"],"","Cooking Pot","Signature",["Meat","Stir-Fry"],70,"Lightfoot I",[]],["Veggie Rice Yogurt","โยเกิร์ตข้าวและผัก","79",["Rice","Vegetable"],"","Blender","Simple",["Drink"],35,"",[]],["Veggie Soba","โซบะผัก","112",["Wheat","Vegetable"],"","Cooking Pot","Simple",["Vegetarian Dish","Main Dish"],40,"",[]],["Veggie Stir-Fry","ผัดผัก","1",["Vegetable","Vegetable"],"","Cooking Pot","Simple",["Vegetarian Dish","Stir-Fry"],40,"Power Spread I",[]],["Vibrant Veggie Juice","น้ำผักผลไม้หลากสี","80",["Red Fruit","Green Vegetable","Yellow Fruit"],"","Blender","Signature",["Drink"],50,"",[]],["Waffle Fruit Tea","ชาผลไม้วาฟเฟิล","70",["Wheat","Fruit"],"","Cooking Pot","Secret",["Drink"],35,"",[]],["Wheat Cake","เค้กข้าวสาลี","55",["Grain","Egg"],"","Oven","Simple",["Dessert"],35,"",[]]]
+</script>
+<script src="dish-metadata.js"></script>
+<script>
+const ingredientGrades = {"BBQ Meatshrooms": ["", "Rare"], "Bamboo Apple Slushie": ["", "Rare"], "Bamboo Infused Fish Soup": ["", "", "Rare"], "Blueberry Peach Bun": ["Rare", ""], "Braised Hodgepodge": ["", "Rare", ""], "Campfire-Grilled Fish": ["Rare", ""], "Carapulcra Stew": ["Rare", ""], "Carrot & Meat Stew": ["Rare", ""], "Caterpillar Fungus Herbal Remedy": ["", "", "Rare"], "Chilled Fruit Noodles": ["", "Rare"], "Citrus Peach Bun": ["Rare", ""], "Cloud-Froth Wheat Milk": ["Rare", ""], "Cloudlet Cookies": ["Rare", ""], "Cream Cheese Garlic Bun": ["Rare", "", ""], "Crimson Tassel Peach Bun": ["Rare", ""], "Crystal-Glazed Fish with Rice": ["Rare", "", ""], "Di San Xian": ["", "Rare", ""], "Dreamy Blend": ["Stellar", ""], "Dreamy Claypot Medley": ["Stellar", ""], "Dreamy Coast Seafood Feast": ["Stellar", "", "", ""], "Dreamy Fish Trio": ["Stellar", "", ""], "Dreamy Fresh-Catch Sushi": ["Stellar", "", "", ""], "Dreamy Garden's Bounty Feast": ["", "Stellar", ""], "Dreamy Golden Fried Rice": ["", "", "", "Stellar"], "Dreamy Miracle Garlic Lobster": ["Stellar", "", "", ""], "Dreamy Mixed Grill": ["Stellar", ""], "Dreamy Ruby & Emerald Fish Feast": ["Stellar", "", ""], "Dreamy Seabreeze Lobster Stew": ["Rare", "", "", ""], "Dreamy Shellfish & Seafood Platter": ["", "", "", "Stellar"], "Dreamy Stargazy Blueberry Pie": ["", "", "", "Stellar"], "Dreamy Strawberry Shortcake": ["", "", "", "Stellar"], "Dreamy Tomato Noodle Soup": ["", "", "", "Stellar"], "Floral Melon Pie": ["Rare", "", ""], "Four Seasons Soup": ["Rare", ""], "Fruit Fiesta Donut": ["", "Rare"], "Fruit-Infused Fish Stew": ["", "Rare"], "Fruity Rice Cake Trio": ["Rare", "", "", ""], "Fruity Wheat Milk": ["Rare", "", ""], "Granny's Veggie Fried Rice": ["", "", "", "Stellar"], "Grilled Shrimp & Lobster Fruit Platter": ["", "Rare", ""], "Hearty Fish & Veggie Ramen": ["", "", "Rare"], "Jumbo Fish Temaki": ["", "", "Rare"], "Kabuto Rice Bun": ["Rare", ""], "Pandan Peach Bun": ["Rare", ""], "Prime Veggie Wheat Blend": ["", "Rare", ""], "Rainbow Fruit Rice Bowl": ["", "", "", "Rare"], "Rare Blend": ["Rare", ""], "Rare Claypot Medley": ["Rare", ""], "Rare Crab & Spring Bamboo Broth": ["Rare", "", ""], "Rare Mixed Grill": ["Rare", ""], "Sea Breeze Pizza": ["", "", "Rare"], "Seafood Clay Pot Rice": ["Rare", ""], "Seafood Combo Noodle Soup": ["Rare", ""], "Seared Seafood Platter": ["Rare", "", ""], "Seaside Skewers": ["Rare", "", ""], "Seasonal Veggie BBQ Party": ["Rare", "Rare", "Rare", "Rare"], "Shrimp & Fish Tempura": ["", "", "Rare"], "Spicy Lobster Soup": ["", "", "Rare"], "Spicy Smash-atouille Rice": ["Rare", "", ""], "Tomato & Shoot Borscht": ["Rare", "", ""], "Tricolor Veggie Rice Bake": ["Rare", "", "", ""], "Urchin Shell Steamed Egg": ["Rare", "", ""]};
+const recipes = JSON.parse(document.querySelector('#recipes').textContent);
+const names = {
+  'Fruit':'ผลไม้','Mushroom':'เห็ด','Seafood':'อาหารทะเล','Rice':'ข้าว','Milk':'นม','Bamboo Shoot':'หน่อไม้','Vegetable':'ผัก','Fish':'ปลา','Grain':'ธัญพืช','Flower':'ดอกไม้','Wheat':'ข้าวสาลี','Corn':'ข้าวโพด','Carrot':'แครอต','Eggplant':'มะเขือม่วง','Garlic':'กระเทียม','Potato':'มันฝรั่ง','Cucumber':'แตงกวา','Blue Fruit':'ผลไม้สีน้ำเงิน','Yellow Fruit':'ผลไม้สีเหลือง','Red Fruit':'ผลไม้สีแดง','Green Fruit':'ผลไม้สีเขียว','Yellow Vegetable':'ผักสีเหลือง','Red Vegetable':'ผักสีแดง','Green Vegetable':'ผักสีเขียว','Meat (Type)':'เนื้อสัตว์ (ประเภท)','Produce':'ผลผลิต','Meat':'เนื้อสัตว์','Crab':'ปู','Hermit Crab (Type)':'ปูเสฉวน (ประเภท)','Shellfish':'หอย','Freshwater Fish':'ปลาน้ำจืด','Saltwater Fish':'ปลาทะเล','Pepper':'พริก','Shrimp':'กุ้ง','Tomato':'มะเขือเทศ','Egg':'ไข่','Lobster':'ล็อบสเตอร์','Blueberry':'บลูเบอร์รี','Strawberry':'สตรอว์เบอร์รี','Melon':'เมลอน','Cabbage':'กะหล่ำปลี','Apple':'แอปเปิล','Plum':'พลัม','Pineapple':'สับปะรด','Sea Urchin (Type)':'เม่นทะเล (ประเภท)','Cactus Fruit':'ผลกระบองเพชร','Avocado':'อะโวคาโด','Mango':'มะม่วง',
+  'Cooking Pot':'หม้อปรุงอาหาร','Blender':'เครื่องปั่น','Oven':'เตาอบ','Simple':'อาหารพื้นฐาน','Signature':'อาหารซิกเนเจอร์','Banquet':'อาหารงานเลี้ยง','Secret':'อาหารลับ','Miracle Feast':'งานเลี้ยงมหัศจรรย์','Mysterious Dish':'อาหารปริศนา','Drink':'เครื่องดื่ม','Mixed':'ผสมผักและเนื้อ','Fried Food':'ของทอด','Dessert':'ของหวาน','Soup':'ซุป','Vegetarian Dish':'อาหารผัก','Stir-Fry':'อาหารผัด','Grilled Dish':'อาหารย่าง','Stew':'สตู','Meat Dish':'อาหารเนื้อสัตว์','Main Dish':'อาหารจานหลัก','Mixed Dish':'ผสมผักและเนื้อ',
+  'Common':'ทั่วไป','Uncommon':'ไม่ทั่วไป','Rare':'หายาก','Stellar':'ระดับดาว','Gold':'สีทอง','Purple':'สีม่วง',
+  'Mighty Strike':'ฟาดทรงพลัง','Power Spread':'แผ่พลัง','Quick Tilling':'พรวนดินไว','Lightfoot':'ฝีเท้าเบา','Angler\x27s Strength':'พลังนักตกปลา','Food Poisoning':'อาหารเป็นพิษ'
+};
+function thai(value) {
+  if (names[value]) return names[value];
+  if (value.includes(' / ')) return value.split(' / ').map(thai).join(' / ');
+  const cultivar = value.match(/^(Plump|Strange|Dreamcrown) (.*)$/);
+  if (cultivar) return thai(cultivar[2]) + ' ' + cultivar[1];
+  const effect = value.match(/^(.*) (I{1,3})$/);
+  if (effect && names[effect[1]]) return names[effect[1]] + ' ' + effect[2];
+  return value;
+}
+const el = id => document.getElementById(id);
+function node(tag, cls, label) {
+  const item = document.createElement(tag);
+  if (cls) item.className = cls;
+  if (label !== undefined) item.textContent = label;
+  return item;
+}
+const [qualityOf, artworkOf] = [
+  recipe => dishMetadata[recipe[0]]?.[0] || '',
+  recipe => dishMetadata[recipe[0]]?.[1] || ''
+];
+const effectOf = recipe => recipe[9].replace(/ I{1,3}$/,'');
+const dishType = (recipe, value) => recipe[7].includes(value) ||
+  (value === 'Mixed' && recipe[7].includes('Mixed Dish'));
+const axes = [
+  {key:'quality',label:'คุณภาพอาหาร',values:['Common','Uncommon','Rare','Stellar','Purple','Gold'],matches:(r,v)=>qualityOf(r)===v},
+  {key:'level',label:'เลเวลทำอาหาร',values:['1','2','3','4'],matches:(r,v)=>r[4]===v},
+  {key:'ware',label:'อุปกรณ์ครัว',values:['Cooking Pot','Blender','Oven'],matches:(r,v)=>r[5]===v},
+  {key:'category',label:'หมวดหมู่',values:['Simple','Signature','Banquet','Secret','Mysterious Dish'],matches:(r,v)=>r[6]===v},
+  {key:'type',label:'ประเภทอาหาร',values:['Dessert','Drink','Grilled Dish','Mixed','Fried Food','Soup','Main Dish','Stew','Stir-Fry','Miracle Feast'],matches:dishType},
+  {key:'effect',label:'เอฟเฟกต์',values:["Angler's Strength",'Lightfoot','Mighty Strike','Power Spread','Quick Tilling','Food Poisoning'],matches:(r,v)=>effectOf(r)===v}
+];
+const active = new Map();
+const filterButtons = new Map();
+function selectFilter(key, value) {
+  active.set(key,value);
+  for (const button of filterButtons.get(key)) {
+    button.setAttribute('aria-pressed', String(button.dataset.value === value));
+  }
+}
+for (const axis of axes) {
+  const row = node('div','filter-row');
+  const label = node('strong','',axis.label);
+  label.id = 'filter-' + axis.key;
+  const group = node('div','chips');
+  group.setAttribute('role','group');
+  group.setAttribute('aria-labelledby',label.id);
+  const buttons = ['',...axis.values].map(value => {
+    const label = thai(value) || 'ทั้งหมด';
+    const button = node('button','chip',label);
+    button.type = 'button';
+    button.dataset.value = value;
+    if (value && label !== value) button.title = value;
+    button.disabled = !!value && !recipes.some(recipe => axis.matches(recipe,value));
+    button.addEventListener('click',()=>{selectFilter(axis.key,value);render();});
+    return button;
+  });
+  filterButtons.set(axis.key,buttons);
+  selectFilter(axis.key,'');
+  group.append(...buttons);
+  row.append(label,group);
+  el('filter-groups').append(row);
+}
+function dishArt(recipe) {
+  const icon = node('span','icon dish-icon');
+  const artwork = artworkOf(recipe);
+  const missing = () => {
+    icon.classList.add('missing');
+    icon.textContent='—';
+    icon.setAttribute('role','img');
+    icon.setAttribute('aria-label','ยังไม่มีภาพยืนยัน');
+  };
+  if (!artwork) {missing();return icon;}
+  const img = document.createElement('img');
+  img.src = 'dish-icons/' + artwork;
+  img.alt = '';
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  img.addEventListener('error',missing,{once:true});
+  icon.append(img);
+  return icon;
+}
+const normalized = value => value.normalize('NFKC').toLocaleLowerCase('th').replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').trim();
+function sourceText(source) {
+  const cleaned = source.replace(/\s*\*+$/,'').trim();
+  if (cleaned.startsWith('Recipe: ')) return 'สูตรจาก ' + cleaned.slice(8);
+  const chance = cleaned.match(/^Chance to obtain when cooking any (?:dish using )?(.*)$/);
+  if (!chance) return cleaned;
+  return cleaned.includes('dish using ')
+    ? 'มีโอกาสได้เมื่อใช้อุปกรณ์ ' + thai(chance[1])
+    : 'มีโอกาสได้เมื่อปรุงเมนูประเภท ' + thai(chance[1]);
+}
+function groupedIngredients(recipe) {
+  const grades = ingredientGrades[recipe[0]] || [];
+  const groups = new Map();
+  recipe[3].forEach((value,index) => {
+    const grade = grades[index] || '';
+    const key = JSON.stringify([value,grade]);
+    if (!groups.has(key)) groups.set(key,{value,grade,count:0});
+    groups.get(key).count++;
+  });
+  return [...groups.values()];
+}
+function ingredientItem(ingredient, detailed = false) {
+  const {value,grade,count} = ingredient;
+  const label = detailed && thai(value) !== value ? thai(value) + ' · ' + value : thai(value);
+  const item = node('li','',label + (detailed || count > 1 ? ' ×' + count : ''));
+  if (grade) {
+    item.dataset.grade = grade;
+    const badge = node('span','grade-key',detailed ? grade + ' · ' + thai(grade) : grade);
+    badge.dataset.grade = grade;
+    badge.title = 'เกรดขั้นต่ำ ' + thai(grade);
+    item.append(' ',badge);
+  }
+  return item;
+}
+const indexed = recipes.map(r => [r,normalized([r[0],r[1],r[2],...r[3],...r[3].map(thai),r[5],thai(r[5]),r[6],thai(r[6]),...r[7],...r[7].map(thai),r[9],thai(r[9]),...r[10],qualityOf(r),thai(qualityOf(r))].join(' '))]);
+function details(recipe) {
+  const [english,title,number,,level,ware,cat,types,strength,effect,sources] = recipe;
+  el('dish-art').replaceChildren(dishArt(recipe));
+  el('dish-title').textContent = title;
+  el('dish-en').textContent = english;
+  const format = value => thai(value) === value ? value : thai(value) + ' · ' + value;
+  const entries = [
+    ['เลขในวิกิ',number],['วัตถุดิบ',groupedIngredients(recipe).map(item=>ingredientItem(item,true))],
+    ['อุปกรณ์ครัว',format(ware)],['ระดับการทำอาหาร',level],['หมวดหมู่',format(cat)],
+    ['ประเภท',types.map(format).join(', ')],['คุณภาพ',format(qualityOf(recipe))],['ฟื้นฟูพลัง',strength+' Strength'],['เอฟเฟกต์',format(effect)],
+    ['วิธีได้รับ',sources.map(sourceText)]
+  ];
+  el('details').replaceChildren();
+  for (const [label,value] of entries) {
+    const dd = node('dd');
+    if (Array.isArray(value) && value.length) {
+      const list = node('ul');
+      list.append(...value.map(item=>typeof item === 'string' ? node('li','',item) : item));
+      dd.append(list);
+    } else dd.textContent = Array.isArray(value) || !value ? '—' : value;
+    el('details').append(node('dt','',label),dd);
+  }
+  el('dialog').showModal();
+}
+function card(recipe) {
+  const [english,title,,ingredients,,ware,cat,,strength] = recipe;
+  const article = node('article','card');
+  const top = node('div','card-top');
+  const icon = dishArt(recipe);
+  const heading = node('div');
+  heading.append(node('h3','',title),node('p','en',english));
+  top.append(icon,heading);
+  const body = node('div','card-body');
+  const meta = node('div','meta');
+  meta.append(node('span','tag',thai(cat)));
+  if (ware) meta.append(node('span','tag alt',thai(ware)));
+  if (qualityOf(recipe)) meta.append(node('span','tag alt',thai(qualityOf(recipe))));
+  body.append(meta);
+  if (ingredients.length) {
+    const list = node('ul','ingredients');
+    list.append(...groupedIngredients(recipe).map(item=>ingredientItem(item)));
+    body.append(node('p','ing-label','วัตถุดิบ'),list);
+  } else body.append(node('p','sub','ดูวิธีได้รับในรายละเอียด'));
+  const bottom = node('div','card-bottom');
+  const button = node('button','','ดูรายละเอียด');
+  button.type = 'button';
+  button.setAttribute('aria-label','ดูรายละเอียด '+title);
+  button.addEventListener('click',()=>details(recipe));
+  bottom.append(node('strong','','+'+strength+' พลัง'),button);
+  article.append(top,body,bottom);
+  return article;
+}
+function render() {
+  const words=normalized(el('query').value).split(/\s+/).filter(Boolean);
+  const result = indexed.filter(([recipe,index]) =>
+    words.every(word => index.includes(word)) &&
+    axes.every(axis => !active.get(axis.key) || axis.matches(recipe,active.get(axis.key)))
+  ).map(([recipe]) => recipe);
+  if(el('sort').value==='strength') result.sort((a,b)=>b[8]-a[8]);
+  if(el('sort').value==='thai') result.sort((a,b)=>a[1].localeCompare(b[1],'th'));
+  el('count').textContent=result.length+' / '+recipes.length+' เมนู';
+  el('empty').hidden=result.length>0;
+  el('grid').replaceChildren(...result.map(card));
+}
+el('finder').addEventListener('submit',event=>{event.preventDefault();render();});
+el('query').addEventListener('input',render);
+el('sort').addEventListener('change',render);
+el('reset-filters').addEventListener('click',()=>{el('finder').reset();for(const axis of axes) selectFilter(axis.key,'');render();el('query').focus();});
+render();
+</script>
+</body>
+</html>
