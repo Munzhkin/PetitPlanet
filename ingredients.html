@@ -80,7 +80,7 @@ function card(r){
  article.append(text('p',how,'how'),a('แหล่งอ้างอิงวิธีหา',sources[src]));
  if(match){
   if(match[3])article.append(text('p','Miracle Parade · '+match[3],'how'));
-  if(match[4]!=='item')article.append(a('ดูข้อมูลไอเทมใน Miracle Parade','https://miracleparade.com/tha/gallery/'+encodeURIComponent(match[1])));
+  article.append(a('เปิดคลังไอเทม Miracle Parade','https://miracleparade.com/tha/gallery'));
  }
  if(links.length){
   const valid=selected===en&&required ? links.filter(link=>link[2].includes(required)) : links;
