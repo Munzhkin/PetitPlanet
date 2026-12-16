@@ -20,7 +20,7 @@ function link(label, href) {
 function card(th, en, icon, lines) {
   const article = make('article', '', 'card');
   const head = make('div', '', 'card-head');
-  if (icon?.startsWith('https://cdn.miracleparade.com/')) {
+  if (icon?.startsWith('https://cdn.miracleparade.com/') || icon?.startsWith('dish-icons/')) {
     const img = make('img', '', 'art');
     img.src = icon;
     img.alt = '';
